@@ -49,7 +49,20 @@ It simulates real-world attack scenarios (brute-force, port scans, privilege esc
 - **Service Installation (Persistence)**
 
 Screenshots are available in the `screenshots/` folder.
-
+![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-03%20124543.png)
+![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-03%20221319.png)   
+  ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-03%20221553.png)    
+  ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-03%20221703.png)
+  ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20010653%20-%20Copy.png) 
+   ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20010928%20-%20Copy.png) 
+   ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20011034.png)
+    ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20011052.png) 
+     ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20083823.png)
+     ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20083940.png)
+      ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20084011%20-%20Copy%20(2).png) 
+      ![image alt](https://github.com/althafmohammed1818-crypto/Splunk-SOC-Lab-Windows-audit-policy/blob/f86b7ef0fc12f27b6be90a02a59593c4dd437d3c/Screenshot%202026-04-05%20084011.png)
+   
+ 
 ---
 ## 🌍 Why This Lab Helps in Real Scenarios
 
